@@ -3,6 +3,13 @@
 **FunPay Nexus** — современный open-source комбайн нового поколения для автоматизации торговли на FunPay с полноценным **Real-Time Web UI**, мультиаккаунтингом из коробки, шифрованием секретов в оперативной памяти (RAM) и крипто-защищенным репрайсером.
 
 ---
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/0886cb5e-d92c-4a5b-b9c1-84e5e8b32299" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/48cf80d8-c2d9-4256-8a98-9132cd72b5c5" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/a3ca6cef-75be-471b-ba1e-f1018c589a15" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/d7d250fe-ac14-4e84-aa58-c6a3750ebb11" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/43d3f814-b2bb-43c8-8e90-dfaaffbdc20e" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/1c453a82-2209-41f3-81db-32a873db354b" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/ec1ddbe2-8a00-42c8-9f77-f463980c55ec" />
 
 ## 🔥 Почему FunPay Nexus лучше существующих решений?
 
